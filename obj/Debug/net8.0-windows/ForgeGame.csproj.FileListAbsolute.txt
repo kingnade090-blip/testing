@@ -1,0 +1,14 @@
+C:\Users\tummy\Desktop\shotgun\bin\Debug\net8.0-windows\ForgeGame.exe
+C:\Users\tummy\Desktop\shotgun\bin\Debug\net8.0-windows\ForgeGame.deps.json
+C:\Users\tummy\Desktop\shotgun\bin\Debug\net8.0-windows\ForgeGame.runtimeconfig.json
+C:\Users\tummy\Desktop\shotgun\bin\Debug\net8.0-windows\ForgeGame.dll
+C:\Users\tummy\Desktop\shotgun\bin\Debug\net8.0-windows\ForgeGame.pdb
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ForgeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ForgeGame.AssemblyInfoInputs.cache
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ForgeGame.AssemblyInfo.cs
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ForgeGame.csproj.CoreCompileInputs.cache
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ForgeGame.dll
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\refint\ForgeGame.dll
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ForgeGame.pdb
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ForgeGame.genruntimeconfig.cache
+C:\Users\tummy\Desktop\shotgun\obj\Debug\net8.0-windows\ref\ForgeGame.dll
